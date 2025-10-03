@@ -1,0 +1,87 @@
+body {
+    background-color: #121212;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #8A2BE2; /* BlueViolet */
+}
+
+.game-container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    border: 2px solid #8A2BE2;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #1E1E1E;
+}
+
+.grid {
+    width: 200px; /* 10 blocks * 20px */
+    height: 400px; /* 20 blocks * 20px */
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #000000;
+    border: 1px solid #444;
+}
+
+.grid div {
+    width: 20px;
+    height: 20px;
+    box-sizing: border-box; /* Important for borders */
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.mini-grid {
+    width: 80px; /* 4 blocks * 20px */
+    height: 80px; /* 4 blocks * 20px */
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #000000;
+    border: 1px solid #444;
+}
+
+.mini-grid div {
+    width: 20px;
+    height: 20px;
+    box-sizing: border-box;
+}
+
+#start-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #FFFFFF;
+    background-color: #8A2BE2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#start-button:hover {
+    background-color: #9932CC; /* MediumOrchid */
+}
+
+/* Tetromino Colors */
+.tetromino-I { background-color: #00FFFF; } /* Cyan */
+.tetromino-O { background-color: #FFFF00; } /* Yellow */
+.tetromino-T { background-color: #9900CC; } /* Purple */
+.tetromino-L { background-color: #FF9900; } /* Orange */
+.tetromino-J { background-color: #0066CC; } /* Blue */
+.tetromino-S { background-color: #99CC00; } /* Green */
+.tetromino-Z { background-color: #FF0000; } /* Red */
